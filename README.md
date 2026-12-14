@@ -1,4 +1,4 @@
-# Hola, soy Dereeck Baruc Laínez Castellanos 👋
+# Hola, soy Dereeck Baruc Laínez Castellanos 
 
 **Estudiante de Ingeniería en Computación** en la **Universidad Tecnológica de Honduras (UTH)** | **Honduras**
 
