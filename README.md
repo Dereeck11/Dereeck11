@@ -1,8 +1,8 @@
-# Hola, soy Dereeck Baruc Laínez Castellanos 
+# Hola, soy Dereeck Baruc Laínez Castellanos
 
 **Estudiante de Ingeniería en Computación** en la **Universidad Tecnológica de Honduras (UTH)** | **Honduras**
 
-Me apasiona diseñar y construir sistemas de software completos de punta a punta: desde aplicaciones móviles nativas y backends REST seguros con bases de datos relacionales, hasta paneles de Business Intelligence, visión por computadora y pipelines automatizados de gráficos 3D en Python.
+Me apasiona diseñar y construir sistemas de software completos de punta a punta: desde aplicaciones móviles nativas y backends REST seguros con bases de datos relacionales, hasta paneles de Business Intelligence, visión por computadora y pipelines automatizados de gráficos 3D en Python, todos verificados con **CI/CD en GitHub Actions**.
 
 ---
 
@@ -26,7 +26,8 @@ Me apasiona diseñar y construir sistemas de software completos de punta a punta
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine%205-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender%20bpy-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 
-**Herramientas e Ingeniería**  
+**Ingeniería, Calidad y DevOps**  
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -34,16 +35,18 @@ Me apasiona diseñar y construir sistemas de software completos de punta a punta
 
 ---
 
-## Proyectos Destacados
+## Proyectos Destacados (con CI/CD Automatizado)
 
-| Proyecto | Stack Principal | Descripción |
-| :--- | :--- | :--- |
-| [**SysAutoPOS**](https://github.com/Dereeck11/SysAutoPOS) | `Kotlin` · `Android` · `PHP REST API` · `MySQL` | Plataforma Full-Stack POS para concesionario automotriz con RBAC por Bearer Token, facturación fiscal SAR/CAI/ISV, simulador de financiamiento, Kardex, triggers y vistas SQL. |
-| [**BarberSoft**](https://github.com/Dereeck11/BarberSoft) | `Python` · `Flask 3` · `SQLite` · `Gunicorn` | Sistema web de gestión de barbería endurecido bajo OWASP (CSP con nonce por solicitud, CSRF, rate-limiting HMAC-SHA256, detección de conflictos de citas y respaldos atómicos verificados). |
-| [**ApexParts-ERP-POS**](https://github.com/Dereeck11/ApexParts-ERP-POS) | `PHP MVC` · `MySQL PDO` · `AJAX SPA` | Sistema empresarial ERP/POS de inventario, facturación con transacciones SQL, arqueo de caja, carga parcial SPA vía AJAX, protección CSRF global y logs de auditoría. |
-| [**Zompick-UE5-Pipeline**](https://github.com/Dereeck11/Zompick-UE5-Pipeline) | `Unreal Engine 5.7` · `Python` · `Blender bpy` · `NumPy` | Videojuego FPS 3D con motor runtime en Python (`9,912` líneas), Object Pooling, Raycast analítico y pipeline procedural offline para generar modelos 3D FBX y texturas PBR/ORM. |
-| [**Computer-Vision-OpenCV-Labs**](https://github.com/Dereeck11/Computer-Vision-OpenCV-Labs) | `Python` · `OpenCV` · `NumPy` · `Jupyter` | Colección de cuadernos de visión por computadora: procesamiento de imágenes, bordes/contornos, *template matching* y detección facial con Haar Cascades. |
-| [**PowerBI-Global-VideoGame-Sales**](https://github.com/Dereeck11/PowerBI-Global-VideoGame-Sales) | `Power BI` · `DAX` · `Data Warehousing` | Dashboard ejecutivo interactivo de ventas globales de videojuegos con medidas DAX, filtrado cruzado y documentación de Data Warehouse y modelado dimensional. |
+| Proyecto | Stack Principal | Estado CI | Descripción |
+| :--- | :--- | :---: | :--- |
+| [**SysAutoPOS**](https://github.com/Dereeck11/SysAutoPOS) | `Kotlin` · `Android` · `PHP API` · `MySQL` | [![CI](https://github.com/Dereeck11/SysAutoPOS/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/SysAutoPOS/actions/workflows/ci.yml) | Plataforma Full-Stack POS para concesionario automotriz con Bearer Token, RBAC, facturación fiscal SAR/CAI/ISV, simulador financiero, Kardex, triggers y vistas SQL. |
+| [**BarberSoft**](https://github.com/Dereeck11/BarberSoft) | `Python` · `Flask 3` · `SQLite` · `Gunicorn` | [![CI](https://github.com/Dereeck11/BarberSoft/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/BarberSoft/actions/workflows/ci.yml) | Sistema web endurecido bajo OWASP (CSP con nonce, CSRF, rate-limit HMAC-SHA256, detección de conflictos de citas, backups atómicos verificados y suite `unittest`). |
+| [**ApexParts-ERP-POS**](https://github.com/Dereeck11/ApexParts-ERP-POS) | `PHP MVC` · `MySQL PDO` · `AJAX SPA` | [![CI](https://github.com/Dereeck11/ApexParts-ERP-POS/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/ApexParts-ERP-POS/actions/workflows/ci.yml) | Sistema empresarial ERP/POS de inventario, facturación con transacciones SQL, arqueo de caja, carga parcial SPA vía AJAX, protección CSRF global y logs de auditoría. |
+| [**Zompick-UE5-Pipeline**](https://github.com/Dereeck11/Zompick-UE5-Pipeline) | `UE 5.7` · `Python` · `Blender bpy` · `NumPy` | [![CI](https://github.com/Dereeck11/Zompick-UE5-Pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/Zompick-UE5-Pipeline/actions/workflows/ci.yml) | Videojuego FPS 3D con motor runtime en Python (`9,912` líneas), Object Pooling, Raycast analítico y pipeline procedural 3D FBX + texturas PBR/ORM. |
+| [**Computer-Vision-OpenCV-Labs**](https://github.com/Dereeck11/Computer-Vision-OpenCV-Labs) | `Python` · `OpenCV` · `NumPy` · `Jupyter` | [![CI](https://github.com/Dereeck11/Computer-Vision-OpenCV-Labs/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/Computer-Vision-OpenCV-Labs/actions/workflows/ci.yml) | Cuadernos de visión por computadora: procesamiento de imágenes, bordes/contornos, *template matching* y detección facial con Haar Cascades. |
+| [**PowerBI-Global-VideoGame-Sales**](https://github.com/Dereeck11/PowerBI-Global-VideoGame-Sales) | `Power BI` · `DAX` · `Data Warehousing` | [![CI](https://github.com/Dereeck11/PowerBI-Global-VideoGame-Sales/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/PowerBI-Global-VideoGame-Sales/actions/workflows/ci.yml) | Dashboard ejecutivo interactivo de ventas globales de videojuegos con 12 visuales, medidas DAX, filtrado cruzado y documentación de modelado dimensional. |
+| [**Android-Java-PHP-REST-API**](https://github.com/Dereeck11/Android-Java-PHP-REST-API) | `Java` · `OkHttp` · `PHP MVC` · `Postman` | [![CI](https://github.com/Dereeck11/Android-Java-PHP-REST-API/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/Android-Java-PHP-REST-API/actions/workflows/ci.yml) | App Android Java + API REST PHP MVC + colección Postman + herramienta CLI transaccional para migración de contraseñas a `bcrypt`. |
+| [**academic-portfolio-template**](https://github.com/Dereeck11/academic-portfolio-template) | `HTML5` · `CSS3` · `JS Vanilla` · `Pages` | [![Pages](https://github.com/Dereeck11/academic-portfolio-template/actions/workflows/pages.yml/badge.svg)](https://dereeck11.github.io/academic-portfolio-template/) | Plantilla web interactiva *data-driven* con partículas Canvas y despliegue continuo en [GitHub Pages](https://dereeck11.github.io/academic-portfolio-template/). |
 
 ---
 
