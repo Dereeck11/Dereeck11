@@ -1,7 +1,7 @@
 # Hola, soy Dereeck Baruc Laínez Castellanos
 
 **Estudiante de Ingeniería en Computación** en la **Universidad Tecnológica de Honduras (UTH)** | **Honduras**  
-🌐 **Portafolio Web en Vivo:** https://dereeck11.github.io/
+🌐 **Portafolio Web en Vivo:** https://dereeck11.github.io/ | 🚀 **Demo BarberSoft:** https://barbersoft-demo.onrender.com
 
 Me apasiona diseñar y construir sistemas de software completos de punta a punta: desde aplicaciones móviles nativas y backends REST seguros con bases de datos relacionales, hasta paneles de Business Intelligence, visión por computadora y pipelines automatizados de gráficos 3D en Python, todos verificados con **CI/CD en GitHub Actions**.
 
@@ -41,7 +41,7 @@ Me apasiona diseñar y construir sistemas de software completos de punta a punta
 | Proyecto | Stack Principal | Estado CI | Descripción |
 | :--- | :--- | :---: | :--- |
 | [**SysAutoPOS**](https://github.com/Dereeck11/SysAutoPOS) | `Kotlin` · `Android` · `PHP API` · `MySQL` | [![CI](https://github.com/Dereeck11/SysAutoPOS/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/SysAutoPOS/actions/workflows/ci.yml) | Plataforma Full-Stack POS para concesionario automotriz con Bearer Token, RBAC, facturación fiscal SAR/CAI/ISV, simulador financiero, Kardex, triggers y vistas SQL. |
-| [**BarberSoft**](https://github.com/Dereeck11/BarberSoft) | `Python` · `Flask 3` · `SQLite` · `Gunicorn` | [![CI](https://github.com/Dereeck11/BarberSoft/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/BarberSoft/actions/workflows/ci.yml) | Sistema web endurecido bajo OWASP (CSP con nonce, CSRF, rate-limit HMAC-SHA256, detección de conflictos de citas, backups atómicos verificados y suite `unittest`). |
+| [**BarberSoft**](https://github.com/Dereeck11/BarberSoft) | `Python` · `Flask 3` · `SQLite` · `Gunicorn` | [![CI](https://github.com/Dereeck11/BarberSoft/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/BarberSoft/actions/workflows/ci.yml) | Sistema web endurecido bajo OWASP (CSP con nonce, CSRF, rate-limit HMAC-SHA256, backups atómicos y `unittest`). **[Demo en Vivo](https://barbersoft-demo.onrender.com)** (`admin@barbersoft.demo` / `DemoBarber2026!`). |
 | [**ApexParts-ERP-POS**](https://github.com/Dereeck11/ApexParts-ERP-POS) | `PHP MVC` · `MySQL PDO` · `AJAX SPA` | [![CI](https://github.com/Dereeck11/ApexParts-ERP-POS/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/ApexParts-ERP-POS/actions/workflows/ci.yml) | Sistema empresarial ERP/POS de inventario, facturación con transacciones SQL, arqueo de caja, carga parcial SPA vía AJAX, protección CSRF global y logs de auditoría. |
 | [**Zompick-UE5-Pipeline**](https://github.com/Dereeck11/Zompick-UE5-Pipeline) | `UE 5.7` · `Python` · `Blender bpy` · `NumPy` | [![CI](https://github.com/Dereeck11/Zompick-UE5-Pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/Zompick-UE5-Pipeline/actions/workflows/ci.yml) | Videojuego FPS 3D con motor runtime en Python (`9,912` líneas), Object Pooling, Raycast analítico y pipeline procedural 3D FBX + texturas PBR/ORM. |
 | [**Computer-Vision-OpenCV-Labs**](https://github.com/Dereeck11/Computer-Vision-OpenCV-Labs) | `Python` · `OpenCV` · `NumPy` · `Jupyter` | [![CI](https://github.com/Dereeck11/Computer-Vision-OpenCV-Labs/actions/workflows/ci.yml/badge.svg)](https://github.com/Dereeck11/Computer-Vision-OpenCV-Labs/actions/workflows/ci.yml) | Cuadernos de visión por computadora: procesamiento de imágenes, bordes/contornos, *template matching* y detección facial con Haar Cascades. |
