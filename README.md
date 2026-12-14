@@ -1,6 +1,7 @@
 # Hola, soy Dereeck Baruc Laínez Castellanos
 
-**Estudiante de Ingeniería en Computación** en la **Universidad Tecnológica de Honduras (UTH)** | **Honduras**
+**Estudiante de Ingeniería en Computación** en la **Universidad Tecnológica de Honduras (UTH)** | **Honduras**  
+🌐 **Portafolio Web en Vivo:** https://dereeck11.github.io/
 
 Me apasiona diseñar y construir sistemas de software completos de punta a punta: desde aplicaciones móviles nativas y backends REST seguros con bases de datos relacionales, hasta paneles de Business Intelligence, visión por computadora y pipelines automatizados de gráficos 3D en Python, todos verificados con **CI/CD en GitHub Actions**.
 
